@@ -1,1 +1,3 @@
-Welcome to the ViXtRiA-System_Audio_Component wiki!
+ViXtRiA-SystemのWikiへようこそ！
+
+不明点があればDiscordにてAdminへご質問いただくか、公式TwitterのDMまでご連絡ください
