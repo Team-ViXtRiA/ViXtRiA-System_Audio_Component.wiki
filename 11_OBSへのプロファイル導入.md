@@ -9,5 +9,8 @@ ViXtRiA-Systemを提供している「ViXtRiA-Server」へ配信するにはOBS�
 
 https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases	
 
+# プロファイルの導入手順
+～手順～
+
 # プロファイルの切替手順
-下記のReleaseよりダウンロードしてOBSへ導入してください
+～手順～
