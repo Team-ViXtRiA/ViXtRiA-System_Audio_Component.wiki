@@ -15,7 +15,7 @@ https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases
 <br>
 # プロファイルの導入手順
 ## WindowsでOBSをお使いの場合
-1. OBSを開いている場合は閉じるBR>
+1. OBSを開いている場合は閉じる<BR>
 1. 配布先から下記のようなファイル名形式である、Windows向けファイルをダウンロード<BR>
 　　ViXtRiA-System_OBS_Setup_for_Windows_vX.X.X.exe<BR>
 1. ダウンロードしたインストーラーを実行<BR>
