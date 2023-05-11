@@ -14,7 +14,7 @@ https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases
 <br>
 <br>
 # プロファイルの導入手順
-## Windows
+## Windows環境でOBSをお使いの場合
 1. OBSを開いている場合は閉じるBR>
 1. 配布先から下記のようなファイル名形式である、Windows向けファイルをダウンロード<BR>
 　　ViXtRiA-System_OBS_Setup_for_Windows_vX.X.X.exe<BR>
@@ -26,7 +26,7 @@ https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases
 1. 「ViXtRiA-System_Stream★_48k」が３種類あることを確認<BR>
 1. 導入完了<BR>
 
-## macOS
+## macOS環境でOBSをお使いの場合
 1. 配布先から下記のようなファイル名形式である、macOS向けファイルをダウンロードしてください<BR>
 　　ViXtRiA-System_OBS_Setup_for_macOS_vX.X.X.zip<BR>
 1. ダウンロードしたOBSのプロファイルデータを任意の「わかりやすい場所」へ解凍します<BR>
