@@ -17,8 +17,10 @@ https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases
 ## WindowsでOBSをお使いの場合
 1. OBSを開いている場合は閉じる<BR>
 1. 配布先から下記のようなファイル名形式である、Windows向けファイルをダウンロード<BR>
-　　ViXtRiA-System_OBS_Setup_for_Windows_vX.X.X.exe<BR>
-1. ダウンロードしたインストーラーを実行<BR>
+　　ViXtRiA-System_OBS_Setup_for_Windows_vX.X.X.zip<BR>
+1. ダウンロードしたzipを開き、インストーラーを実行<BR>
+1. 「Windows によって PC が保護されました」の画面で「詳細情報」をクリック<BR>
+1. 「実行」をクリックし、インストーラーを開く<BR>
 1. 「インストール」を押下<BR>
 1. インストーラーを終了<BR>
 1. OBSを起動<BR>
