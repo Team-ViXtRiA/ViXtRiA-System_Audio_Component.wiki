@@ -27,6 +27,8 @@ https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases
 1. 画面上部にある「プロファイル」を選択
 1. 「ViXtRiA-System_Stream★_48k」が３種類あることを確認<BR>
 1. 導入完了<BR>
+<br>
+<br>
 
 ## macOSでOBSをお使いの場合
 1. 配布先から下記のようなファイル名形式である、macOS向けファイルをダウンロードしてください<BR>
@@ -55,6 +57,9 @@ https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases
 1. OBSのウィンドウタイトルに「プロファイル：ViXtRiA-System_Stream★_48k」の記載があることを確認<BR>
 1. 『録画開始』のボタンを押下し、ViXtRiA-Systemへ配信を繋ぎます<br>
 　　※一般的に使う"配信開始"ボタンではなく「録画開始」ボタンであることに注意してください
+
+<br>
+<br>
 
 # 上り回線が遅く、配信が安定しない場合
 通常時に利用する『録画開始』ではなく、「配信開始」ボタンを押すことで、<br>
