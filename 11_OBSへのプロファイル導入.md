@@ -45,6 +45,8 @@ https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases
 1. (繰返し3回目) OBSの右上付近より「プロファイル」を選択<BR>
 1. (繰返し3回目) 「インポート」を選択し、プロファイル読込画面を表示<BR>
 1. (繰返し3回目) 解凍先フォルダまで移動し、「ViXtRiASystem_Stream3_48k」フォルダを選択<BR>
+1. Stream1,Stream2,Stream3の３種があることを確認<BR>
+
 ～DJ-VJ連携用プロファイルのインポート～
 1. (繰返し4回目) OBSの右上付近より「プロファイル」を選択<BR>
 1. (繰返し4回目) 「インポート」を選択し、プロファイル読込画面を表示<BR>
@@ -56,7 +58,8 @@ https://github.com/Team-ViXtRiA/ViXtRiA-System_OBS_Profile/releases
 1. (繰返し6回目) 「インポート」を選択し、プロファイル読込画面を表示<BR>
 1. (繰返し6回目) 解凍先フォルダまで移動し、「ViXtRiASystem_To_VJ_C_48k」フォルダを選択<BR>
 1. 画面上部にある「プロファイル」を選択<BR>
-1. Stream1,Stream2,Stream3の３種があることを確認<BR>
+1. To_VJ_A,To_VJ_B,To_VJ_Cの３種があることを確認<BR>
+
 1. 導入完了<BR>
 <br><br>
 
