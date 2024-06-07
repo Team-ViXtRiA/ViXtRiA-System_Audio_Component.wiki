@@ -7,3 +7,6 @@ https://calendar.google.com/calendar/u/0/embed?src=vrc.spa@gmail.com&ctz=Asia/To
 
 # ViXtRiA-System-Controller
 http://vrc-spa-adk.v4.softether.net:813/
+
+# ランニングコストのカンパはこちらから
+https://kyo-0813.fanbox.cc/plans
